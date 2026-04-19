@@ -1,0 +1,10 @@
+{
+  "extends": ["google"],
+  "env": {
+    "jest": true,
+    "browser": true
+  },
+  "rules": {
+    "max-len": ["error", { "code": 120 }]
+  }
+}
